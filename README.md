@@ -1,16 +1,17 @@
-# apkabsensi
+# Absensi
 
-A new Flutter project.
+Attendance tracking mobile application built with Flutter.
 
-## Getting Started
+## Stack
 
-This project is a starting point for a Flutter application.
+- Flutter / Dart (SDK `^3.8.1`)
+- `provider` for state management
+- `http` for REST API requests
+- `flutter_localizations`
 
-A few resources to get you started if this is your first Flutter project:
+## Setup
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
